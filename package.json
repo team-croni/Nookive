@@ -43,26 +43,26 @@
   },
   "dependencies": {
     "@bybas/weather-icons": "2.0.0",
-    "@tauri-apps/api": "^2.12.4",
+    "@tauri-apps/api": "^2.13.0",
     "@tauri-apps/plugin-dialog": "^2.8.4",
     "highlight.js": "^11.12.0",
     "i18next": "^26.5.11",
-    "lucide-react": "^1.64.0",
+    "lucide-react": "^1.83.0",
     "pdf-parse": "^2.4.5",
-    "pdfjs-dist": "^6.4.299",
+    "pdfjs-dist": "^6.5.438",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-i18next": "^17.1.9"
   },
   "devDependencies": {
-    "@tauri-apps/cli": "^2.12.4",
-    "@types/node": "^22.20.5",
-    "@types/react": "^19.2.18",
+    "@tauri-apps/cli": "^2.13.0",
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.2.7",
-    "@vitejs/plugin-react": "^6.1.1",
-    "oxlint": "^1.90.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.95.0",
     "typescript": "~6.0.2",
-    "vite": "^8.3.5",
-    "vitest": "^5.0.5"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   }
 }
